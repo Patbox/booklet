@@ -7,7 +7,7 @@ import eu.pb4.polymer.resourcepack.api.AssetPaths;
 import eu.pb4.polymer.resourcepack.extras.api.format.item.ItemAsset;
 import eu.pb4.polymer.resourcepack.extras.api.format.item.model.BasicItemModel;
 import eu.pb4.polymer.resourcepack.extras.api.format.item.tint.ConstantTintSource;
-import eu.pb4.polymer.resourcepack.extras.api.format.item.tint.MapColorTintSource;
+import eu.pb4.polymer.resourcepack.extras.api.format.item.tint.DyeTintSource;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.CachedOutput;
 import net.minecraft.data.DataProvider;
@@ -49,7 +49,7 @@ class AssetProvider implements DataProvider {
         };
 
         fromItem.accept(BookletItems.GUIDE_BOOK,
-                ide -> new ItemAsset(new BasicItemModel(ide.withPrefix("item/"), List.of(new ConstantTintSource(-1), new MapColorTintSource(-1))))
+                ide -> new ItemAsset(new BasicItemModel(ide.withPrefix("item/"), List.of(new ConstantTintSource(-1), new DyeTintSource(-1))))
         );
     }
 
